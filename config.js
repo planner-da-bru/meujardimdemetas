@@ -4,6 +4,6 @@ window.CONFIG = {
   chave: ""   // chave PUBLISHABLE (ou "anon"). NUNCA use a secret / service_role.
 };
 window.CONFIG = {
-  url: "https://hyibpkvbdhxbienxeviv.supabase.co",
-  chave: "sb_publishable_SUA_CHAVE_COMPLETA"
+  url: https://hyibpkvbdhxbienxeviv.supabase.co
+  chave: sb_publishable_1DkCwf84I7QOhzuT45tw1A_yvxLUYWI
 };
