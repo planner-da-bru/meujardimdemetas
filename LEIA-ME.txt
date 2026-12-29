@@ -1,0 +1,48 @@
+MEU JARDIM DE METAS – COMO COLOCAR NO AR
+
+ANTES DE TUDO
+No app atual (o do Claude), abra Backup > Exportar backup e guarde o arquivo.
+Se você usa mais de uma conta ou aparelho, exporte em cada um.
+
+PARTE 1 – SUPABASE (onde os dados ficam)
+1. Entre em supabase.com, crie sua conta e um projeto (plano Free).
+   Região: South America (São Paulo), se aparecer.
+2. Abra SQL Editor, cole todo o conteúdo de supabase.sql e toque em Run.
+3. Em Project Settings (ou no botão Connect), copie a Project URL e a chave
+   publishable (ou anon). NUNCA copie a secret / service_role.
+
+PARTE 2 – GITHUB (onde o app fica)
+1. Entre em github.com, crie sua conta e um repositório PUBLIC chamado meu-jardim.
+2. Add file > Upload files: envie TODOS os arquivos desta pasta (soltos, não o zip).
+3. Abra config.js, toque no lápis, cole a URL e a chave entre as aspas e salve (Commit).
+4. Settings > Pages > Source: Deploy from a branch > main > /(root) > Save.
+5. Espere alguns minutos. O endereço será https://SEUUSUARIO.github.io/meu-jardim/
+
+PARTE 3 – LIGAR OS DOIS
+No Supabase: Authentication > URL Configuration.
+Em Site URL e em Redirect URLs coloque o endereço do seu GitHub Pages.
+
+PARTE 4 – PRIMEIRO ACESSO
+1. Abra o endereço, toque em Criar conta, use uma senha só para este app
+   (8 ou mais caracteres) e confirme pelo e-mail.
+2. Depois de criar a SUA conta, desligue novos cadastros no Supabase:
+   Authentication > Sign In / Providers > Allow new users to sign up.
+3. No app: Backup > Escolher arquivo > selecione o backup exportado.
+4. Espere aparecer "Salvo na nuvem" e confira seus dados em outro aparelho.
+   (O botão ☁️ Conta fica no fim do menu; no celular, arraste o menu para o lado.)
+
+PARTE 5 – INSTALAR NO CELULAR
+Android (Chrome): abra o endereço > menu ⋮ > Instalar app (ou Adicionar à tela inicial).
+iPhone (Safari): abra o endereço > Compartilhar > Adicionar à Tela de Início.
+No app instalado, entre com o mesmo e-mail e senha.
+
+PARA NÃO PERDER NADA
+- O plano Free do Supabase PAUSA o projeto após cerca de uma semana com pouco uso.
+  Use o app com frequência. Se pausar, entre no painel do Supabase e reative.
+- Exporte um backup de vez em quando. O plano Free não é um backup.
+- Só confie que está na nuvem quando aparecer "Salvo na nuvem".
+
+O QUE MUDA FORA DO CLAUDE
+- A análise de exames não funciona.
+- PDF com texto é organizado pelo próprio app; foto ou PDF escaneado não é transcrito.
+- Guardar, abrir e baixar PDF continua funcionando.

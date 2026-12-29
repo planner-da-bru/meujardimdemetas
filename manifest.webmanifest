@@ -1,0 +1,14 @@
+{
+  "name": "Meu Jardim de Metas – Planner da Bru",
+  "short_name": "Meu Jardim",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ecdcfc",
+  "theme_color": "#54228f",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
